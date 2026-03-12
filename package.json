@@ -1,0 +1,18 @@
+{
+	"name": "talkmateai",
+	"version": "1.0.0",
+	"description": "AI Support Avatar - Hackathon Demo",
+	"scripts": {
+		"monorepo-setup": "pnpm install",
+		"dev": "pnpm --filter @talkmateai/client dev",
+		"build": "pnpm --filter @talkmateai/client build",
+		"start": "pnpm --filter @talkmateai/client start",
+		"prepare": "husky",
+		"format": "pnpm --filter @talkmateai/client format",
+		"format:check": "pnpm --filter @talkmateai/client format:check"
+	},
+	"author": "kiranbaby14",
+	"devDependencies": {
+		"husky": "^9.1.7"
+	}
+}
